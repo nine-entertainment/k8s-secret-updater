@@ -8,7 +8,7 @@ boto3==1.34.40
 botocore==1.34.40
 certifi==2024.2.2
 cffi==1.16.0
-charset-normalizer==3.3.2
+charset-normalizer==3.5.3
 click==8.1.7
 colorama==0.4.4
 cryptography==42.0.4
